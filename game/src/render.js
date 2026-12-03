@@ -269,8 +269,12 @@ export function render(ctx, view, particles, dt) {
     ctx.beginPath();
     ctx.arc(f.x, f.y, 210, 0, Math.PI * 2);
     ctx.fill();
-    ctx.fillStyle = '#ffe9a8';
-    ctx.fillRect(f.x - 3, f.y - 26, 6, 26);
+    // Lamp head seen from above: a small hot core. The old side-view pole
+    // rect (6x26) floated on the grass as a stray white bar in screenshots.
+    ctx.fillStyle = 'rgba(255, 246, 200, 0.95)';
+    ctx.beginPath();
+    ctx.arc(f.x, f.y, 5, 0, Math.PI * 2);
+    ctx.fill();
   }
   ctx.globalCompositeOperation = 'source-over';
 

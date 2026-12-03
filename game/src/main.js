@@ -338,6 +338,7 @@ window.__raceState = () => ({
   raceTime: race.raceTime,
   points: race.points,
   combo: race.combo,
+  px: player ? player.car.x : 0,
   attract: attract.active,
   results: race.results ? race.results.length : 0,
 });

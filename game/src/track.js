@@ -89,6 +89,8 @@ export const FLOODLIGHTS = [
   { x: 700, y: 1320 }, { x: 1500, y: 1300 }, { x: 2250, y: 900 },
   { x: 1900, y: 380 }, { x: 900, y: 380 }, { x: 420, y: 800 },
   { x: 420, y: 1250 }, { x: 1400, y: 560 },
+  // Infield pools so the middle of the frame never reads as empty dark grass.
+  { x: 1100, y: 900 }, { x: 1750, y: 950 },
 ];
 export const BILLBOARDS = [
   { x: 1700, y: 1300, text: 'NEON', color: '#22e6ff' },
